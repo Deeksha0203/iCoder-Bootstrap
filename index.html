@@ -1,289 +1,282 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>iCoder - Heaven for Programmers</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdCreative Studio - Premium Advertising Design Agency</title>
+  <meta name="description" content="Transform your brand with stunning ad designs. Social media ads, print campaigns, video ads, and brand identity solutions.">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-  <style>
-    .container{
-
-      margin-block: 2rem;
-      column-gap: 1rem;
-    }
-
-
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-
-    <div class="container-fluid">
-      <a class="navbar-brand" href="#">iCoder</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
-        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">AdCreative Studio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="/.vscode/index.html">Home</a>
+            <a class="nav-link active" href="index.html">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="/.vscode/about.html">About</a>
-          <li class="nav-item">
-            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
-              aria-expanded="false">
-              Topics
-            </a>
-          <li class="nav-item">
-            <a class="nav-link" href="/.vscode/contact.html">Contact Us</a>
+            <a class="nav-link" href="about.html">About</a>
           </li>
-          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="#">Technology</a></li>
-            <li><a class="dropdown-item" href="#">Web Development</a></li>
-            <li>
-              <hr class="dropdown-divider">
-            </li>
-            <li><a class="dropdown-item" href="#">Support</a></li>
-            <li><a class="dropdown-item" href="#">Write for us</a></li>
-          </ul>
+          <li class="nav-item">
+            <a class="nav-link" href="#services">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#portfolio">Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
           </li>
         </ul>
-        <form class="d-flex">
-          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
-          <button class="btn btn-outline-light" type="submit">Search</button>
-        </form>
-        <div class="mx-2">
-          <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#loginModal">Login</button>
-          <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#signupModal">SignUp</button>
-        </div>
       </div>
     </div>
   </nav>
 
-<!-- Login Modal -->
-<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title" id="loginModalLabel">Login to iCoder</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div class="modal-body">
-        <form>
-          <div class="mb-3">
-            <label for="exampleInputEmail1" class="form-label">Email address</label>
-            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
-          </div>
-          <div class="mb-3">
-            <label for="exampleInputPassword1" class="form-label">Password</label>
-            <input type="password" class="form-control" id="exampleInputPassword1">
-          </div>
-          <div class="mb-3 form-check">
-            <input type="checkbox" class="form-check-input" id="exampleCheck1">
-            <label class="form-check-label" for="exampleCheck1">Check me out</label>
-          </div>
-          <button type="submit" class="btn btn-primary">Submit</button>
-        </form>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
-  <div class="modal-dialog">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title" id="signupModalLabel">Get an iCoder account</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div class="modal-body">
-        <form>
-          <div class="mb-3">
-            <label for="exampleInputEmail1" class="form-label">Email address</label>
-            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
-            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
-          </div>
-          <div class="mb-3">
-            <label for="exampleInputPassword1" class="form-label">Password</label>
-            <input type="password" class="form-control" id="cexampleInputPassword1">
-          </div>
-          <div class="mb-3">
-            <label for="exampleInputPassword1" class="form-label">Confirm Password</label>
-            <input type="password" class="form-control" id="cexampleInputPassword1">
-          </div>
-          <button type="submit" class="btn btn-primary">Create your account</button>
-        </form>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-      </div>
-    </div>
-  </div>
-</div>
-  <di id="carouselExampleCaptions" class="carousel slide carousel-fade">
-    <div class="carousel-indicators">
-      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
-        aria-current="true" aria-label="Slide 1"></button>
-      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
-        aria-label="Slide 2"></button>
-      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
-        aria-label="Slide 3"></button>
-    </div>
-    <div class="carousel-inner">
-      <div class="carousel-item active">
-        <img src="https://source.unsplash.com/random/1500x500/?code" class="d-block w-100" alt="...">
-        <div class="carousel-caption d-none d-md-block">
-          <h2>Welcome to iCoder</h2>
-          <p>Technology News, Development and Trends</p>
-          <button class="btn btn-primary">Technology</button>
-          <button class="btn btn-success">Web Development</button>
-          <button class="btn btn-danger">Tech fun</button>
-        </div>
-      </div>
-      <div class="carousel-inner">
-        <div class="carousel-item active">
-          <img src="https://source.unsplash.com/random/1500x500/?development" class="d-block w-100" alt="...">
-          <div class="carousel-caption d-none d-md-block">
-            <h2>Welcome to Best Coding Blog</h2>
-            <p>Technology News, Development and Trends</p>
-            <button class="btn btn-primary">Technology</button>
-            <button class="btn btn-success">Web Development</button>
-            <button class="btn btn-danger">Tech fun</button>
-          </div>
-        </div>
-        <div class="carousel-inner">
-          <div class="carousel-item active">
-            <img src="https://source.unsplash.com/random/1500x500/?technologies" class="d-block w-100" alt="...">
-            <div class="carousel-caption d-none d-md-block">
-              <h2>Award Winning Blog</h2>
-              <p>Technology News, Development and Trends</p>
-              <button class="btn btn-primary">Technology</button>
-              <button class="btn btn-success">Web Development</button>
-              <button class="btn btn-danger">Tech fun</button>
-            </div>
-          </div>
-        </div>
-      </div>
-      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
-        data-bs-slide="prev">
-        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Previous</span>
-      </button>
-      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
-        data-bs-slide="next">
-        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-        <span class="visually-hidden">Next</span>
-      </button>
-    </div>
-    </div>
-    </div>
+  <!-- Hero Section -->
+  <section class="hero-section">
     <div class="container">
-    <div class="conatiner my-4">
-      <div class="row mb-2">
-        <div class="col-md-6">
-          <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
-            <div class="col p-4 d-flex flex-column position-static">
-              <strong class="d-inline-block mb-2 text-primary">World</strong>
-              <h3 class="mb-0">Global Conferences</h3>
-              <div class="mb-1 text-body-secondary">May 13</div>
-              <p class="card-text mb-auto">"The Internet has brought communities across the globe closer together
-                through instant communication."</p>
-              <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
-                Continue reading
-                <svg class="bi">
-                  <use xlink:href="#chevron-right"></use>
-                </svg>
-              </a>
-            </div>
-            <div class="col-auto d-none d-lg-block">
-              <img class="bd-placeholder-img" width="200" height="250"
-                src="https://source.unsplash.com/random/200x250/?coding" alt="">
+      <div class="hero-content">
+        <h1 class="display-1">Creative Ads That Convert</h1>
+        <p class="lead">We design stunning advertisements that capture attention and drive results. From social media to print, we bring your brand to life.</p>
+        <div class="hero-buttons">
+          <a href="#portfolio" class="btn btn-custom btn-primary-custom me-3">View Our Work</a>
+          <a href="contact.html" class="btn btn-custom btn-outline-custom">Start Your Project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-3 col-6">
+          <div class="stat-item">
+            <div class="stat-number">500+</div>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-item">
+            <div class="stat-number">200+</div>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-item">
+            <div class="stat-number">15+</div>
+            <div class="stat-label">Awards Won</div>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="stat-item">
+            <div class="stat-number">98%</div>
+            <div class="stat-label">Client Satisfaction</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Services</h2>
+        <p>Comprehensive advertising design solutions tailored to your brand's unique needs</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="service-card">
+            <div class="service-icon bg-gradient-1">📱</div>
+            <h3>Social Media Ads</h3>
+            <p>Eye-catching designs for Facebook, Instagram, LinkedIn, and Twitter that stop the scroll and drive engagement.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="service-card">
+            <div class="service-icon bg-gradient-2">🎬</div>
+            <h3>Video Ads</h3>
+            <p>Dynamic video advertisements and motion graphics that tell your story and captivate your audience.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="service-card">
+            <div class="service-icon bg-gradient-3">📰</div>
+            <h3>Print Ads</h3>
+            <p>Professional print designs for magazines, newspapers, billboards, and brochures that make lasting impressions.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="service-card">
+            <div class="service-icon bg-gradient-1">✨</div>
+            <h3>Brand Identity</h3>
+            <p>Complete brand identity packages including logos, color schemes, and visual guidelines for consistent branding.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="section" style="background: #f8f9fa;">
+    <div class="container">
+      <div class="section-title">
+        <h2>Featured Work</h2>
+        <p>Explore our portfolio of successful advertising campaigns and creative designs</p>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=800&h=600&fit=crop" alt="Social Media Campaign">
+          <div class="portfolio-overlay">
+            <h4>Social Media Campaign</h4>
+            <p>Fashion Brand Launch</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=800&h=600&fit=crop" alt="Video Advertisement">
+          <div class="portfolio-overlay">
+            <h4>Video Advertisement</h4>
+            <p>Tech Product Launch</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=800&h=600&fit=crop" alt="Print Campaign">
+          <div class="portfolio-overlay">
+            <h4>Print Campaign</h4>
+            <p>Luxury Real Estate</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=800&h=600&fit=crop" alt="Brand Identity">
+          <div class="portfolio-overlay">
+            <h4>Brand Identity</h4>
+            <p>Organic Food Company</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&h=600&fit=crop" alt="Digital Campaign">
+          <div class="portfolio-overlay">
+            <h4>Digital Campaign</h4>
+            <p>Fitness App Launch</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&h=600&fit=crop" alt="Corporate Branding">
+          <div class="portfolio-overlay">
+            <h4>Corporate Branding</h4>
+            <p>Financial Services</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>What Our Clients Say</h2>
+        <p>Don't just take our word for it - hear from our satisfied clients</p>
+      </div>
+      <div class="row">
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="testimonial-card">
+            <p class="testimonial-text">AdCreative Studio transformed our brand identity completely. Their creative approach and attention to detail exceeded all our expectations. Highly recommended!</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"></div>
+              <div class="author-info">
+                <h5>Sarah Johnson</h5>
+                <p>CEO, TechStart Inc.</p>
+              </div>
             </div>
           </div>
         </div>
-        <div class="col-md-6">
-          <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
-            <div class="col p-4 d-flex flex-column position-static">
-              <strong class="d-inline-block mb-2 text-danger">Design</strong>
-              <h3 class="mb-0">Learn Designing</h3>
-              <div class="mb-1 text-body-secondary">Nov 11</div>
-              <p class="mb-auto">"Design is in everything we make, but it's also between those things. It's a mix of
-                craft, science, storytelling, propaganda, and philosophy."</p>
-              <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
-                Continue reading
-                <svg class="bi">
-                  <use xlink:href="#chevron-right"></use>
-                </svg>
-              </a>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="testimonial-card">
+            <p class="testimonial-text">Working with this team was an absolute pleasure. They delivered stunning social media ads that increased our engagement by 300%. Professional and creative!</p>
+            <div class="testimonial-author">
+              <div class="author-avatar bg-gradient-2"></div>
+              <div class="author-info">
+                <h5>Michael Chen</h5>
+                <p>Marketing Director, Fashion Forward</p>
+              </div>
             </div>
-            <div class="col-auto d-none d-lg-block">
-              <img class="bd-placeholder-img" width="200" height="250"
-                src="https://source.unsplash.com/random/200x250/?techfun" alt="">
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="testimonial-card">
+            <p class="testimonial-text">The video ads they created for our product launch were phenomenal. The ROI was incredible, and we've continued working with them on multiple campaigns.</p>
+            <div class="testimonial-author">
+              <div class="author-avatar bg-gradient-3"></div>
+              <div class="author-info">
+                <h5>Emily Rodriguez</h5>
+                <p>Founder, GreenLife Organics</p>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </div>
-    <div class="row mb-2">
-      <div class="col-md-6">
-        <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
-          <div class="col p-4 d-flex flex-column position-static">
-            <strong class="d-inline-block mb-2 text-alert">Technology</strong>
-            <h3 class="mb-0">Information</h3>
-            <div class="mb-1 text-body-secondary">April 11</div>
-            <p class="card-text mb-auto">"Technology is a gift of God. After the reward of life, it is possibly the
-              greatest of God's gifts. It is the mother of civilizations, of Art and of Sciences."</p>
-            <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
-              Continue reading
-              <svg class="bi">
-                <use xlink:href="#chevron-right"></use>
-              </svg>
-            </a>
-          </div>
-          <div class="col-auto d-none d-lg-block">
-            <img class="bd-placeholder-img" width="200" height="250"
-              src="https://source.unsplash.com/random/200x250/?technologies" alt="">
-          </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section" style="background: var(--gradient-hero); color: white; text-align: center;">
+    <div class="container">
+      <h2 class="display-3 mb-4">Ready to Elevate Your Brand?</h2>
+      <p class="lead mb-5">Let's create something amazing together. Get in touch for a free consultation.</p>
+      <a href="contact.html" class="btn btn-custom btn-primary-custom btn-lg">Start Your Project Today</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>AdCreative Studio</h4>
+          <p>We are a premium advertising design agency specializing in creating impactful campaigns that drive results.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <p><a href="index.html">Home</a></p>
+          <p><a href="about.html">About Us</a></p>
+          <p><a href="#services">Services</a></p>
+          <p><a href="contact.html">Contact</a></p>
+        </div>
+        <div class="footer-section">
+          <h4>Services</h4>
+          <p><a href="#services">Social Media Ads</a></p>
+          <p><a href="#services">Video Ads</a></p>
+          <p><a href="#services">Print Ads</a></p>
+          <p><a href="#services">Brand Identity</a></p>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <p>Email: hello@adcreative.studio</p>
+          <p>Phone: +1 (555) 123-4567</p>
+          <p>Address: 123 Creative Street, Design City, DC 12345</p>
         </div>
       </div>
-      <div class="col-md-6">
-        <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
-          <div class="col p-4 d-flex flex-column position-static">
-            <strong class="d-inline-block mb-2 text-success">Development</strong>
-            <h3 class="mb-0">Learn Development</h3>
-            <div class="mb-1 text-body-secondary">April 11</div>
-            <p class="mb-auto">"Web development is difficult, only then it is fun to do. You just have to set your
-              standards. If it were to be easy, would anyone do it?"</p>
-            <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
-              Continue reading
-              <svg class="bi">
-                <use xlink:href="#chevron-right"></use>
-              </svg>
-            </a>
-          </div>
-          <div class="col-auto d-none d-lg-block">
-            <img class="bd-placeholder-img" width="200" height="250"
-              src="https://source.unsplash.com/random/200x250/?phone,laptop" alt="">
-          </div>
-        </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024-2025 AdCreative Studio. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
       </div>
     </div>
-    </div>
-  </div>
-  <footer class="container">
-    <p class="float-end"><a href="#">Back to top</a></p>
-    <p>© 2024–2025 Company, Inc. · <a href="#">Privacy</a> · <a href="#">Terms</a></p>
   </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
 </body>
 
 </html>

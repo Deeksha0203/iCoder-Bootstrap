@@ -1,103 +1,269 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>iCoder - Heaven for Programmers</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - AdCreative Studio</title>
+  <meta name="description" content="Learn about AdCreative Studio - our story, team, and creative process behind award-winning advertising designs.">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background: var(--dark-color) !important;">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">AdCreative Studio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#services">Services</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index.html#portfolio">Portfolio</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#">iCoder</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link" aria-current="page" href="/.vscode/index.html">Home</a>
-                    </li>
-                   
-                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
-                            data-bs-toggle="dropdown" aria-expanded="false">
-                            Topics
-                        </a>
-                    <li class="nav-item">
-                        <a class="nav-link" href="/.vscode/contact.html">Contact Us</a>
-                    </li>
-                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                        <li><a class="dropdown-item" href="#">Technology</a></li>
-                        <li><a class="dropdown-item" href="#">Web Development</a></li>
-                        <li>
-                            <hr class="dropdown-divider">
-                        </li>
-                        <li><a class="dropdown-item" href="#">Support</a></li>
-                        <li><a class="dropdown-item" href="#">Write for us</a></li>
-                    </ul>
-                    </li>
-                </ul>
-                <form class="d-flex">
-                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
-                    <button class="btn btn-outline-success" type="submit">Search</button>
-                </form>
-            </div>
-    </nav>
-    <div class="container my-4">
-        <div class="row featurette d-felx align-items-center justify-content-center">
-            <div class="col-md-7">
-                <h2 class="featurette-heading fw-normal lh-1"><span class="text-body-secondary">
-                </span>Write your
-                    Query</h2>
-                <p class="lead">Experience the power of our intelligent search function to effortlessly look up the CPT
-                    or diagnostic codes you need. Enter whole words, partial words, fragments, or descriptions, and
-                    iCoder will instantly display all matching codes, complete with Facility/Non-Facility Rates, RVU
-                    values, and Global Periods. Plus, with ICD10 codes, you'll access necessary edits like gender
-                    specificity, age ranges, pediatric codes, and more.</p>
-            </div>
-            <div class="col-md-5">
-                <img class="img-fluid" src="https://source.unsplash.com/random/400x400/?code,java" alt="">
-            </div>
+  <!-- Page Header -->
+  <section class="hero-section" style="min-height: 60vh;">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="display-2">About Our Studio</h1>
+        <p class="lead">Crafting creative excellence since 2015</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Story Section -->
+  <section class="section">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&h=600&fit=crop" 
+               alt="Our Team" class="img-fluid rounded" style="border-radius: 20px; box-shadow: var(--shadow-lg);">
         </div>
-        <div class="row featurette d-felx align-items-center justify-content-center">
-            <div class="col-md-7 order-md-2">
-                <h2 class="featurette-heading fw-normal lh-1"><span class="text-body-secondary">Add to
-                        Favorites</span></h2>
-                <p class="lead">Discover the ease of organizing your codes with iCoder's favorites feature. Simply tap
-                    to add codes to your favorite folders, tailored to your specific needs. Create unlimited folders and
-                    effortlessly manage codes across multiple folders. Plus, with iCoder's offline functionality, your
-                    favorites stay synchronized across all your devices, ensuring a seamless coding experience no matter
-                    where you are. Stay organized and efficient with iCoder</p>
-            </div>
-            <div class="col-md-5 order-md-1">
-                <img class="img-fluid" src="https://source.unsplash.com/random/400x400/?tech,fun" alt="">
-            </div>
+        <div class="col-lg-6">
+          <h2 class="mb-4">Our Story</h2>
+          <p class="lead mb-4">Founded in 2015, AdCreative Studio began with a simple mission: to create advertising designs that don't just look good, but deliver real results.</p>
+          <p>What started as a small team of passionate designers has grown into a full-service advertising design agency. We've worked with startups, Fortune 500 companies, and everything in between, helping them tell their stories through compelling visual narratives.</p>
+          <p>Our approach combines data-driven insights with creative excellence. We believe that great design is not just about aesthetics—it's about understanding your audience, your goals, and creating work that moves the needle.</p>
+          <p class="mb-0">Today, we're proud to be recognized as one of the leading advertising design agencies, with numerous awards and hundreds of successful campaigns under our belt.</p>
         </div>
-        <div class="row featurette d-felx align-items-center justify-content-center">
-            <div class="col-md-7">
-                <h2 class="featurette-heading fw-normal lh-1"><span class="text-body-secondary">View
-                        Favorites</span></h2>
-                <p class="lead">Effortlessly access and manage your favorite codes with iCoder's intuitive folder
-                    organization. Categorize codes by type and swiftly locate them with custom folder names. Enjoy the
-                    flexibility to create unlimited favorite folders for CPT, ICD10, and ICD10-PCS codes and easily
-                    rename or remove folders as needed. Streamline your coding process and boost productivity with
-                    iCoder!</p>
-            </div>
-            <div class="col-md-5">
-                <img class="img-fluid" src="https://source.unsplash.com/random/400x400/?webdev,mern" alt="">
-            </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission & Vision -->
+  <section class="section" style="background: #f8f9fa;">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="service-card" style="background: white;">
+            <div class="service-icon bg-gradient-1">🎯</div>
+            <h3>Our Mission</h3>
+            <p>To empower brands with creative advertising solutions that captivate audiences and drive measurable results. We strive to be the bridge between your vision and your audience's hearts.</p>
+          </div>
         </div>
-        <footer class="container">
-            <p class="float-end"><a href="#">Back to top</a></p>
-            <p>© 2024–2025 Company, Inc. · <a href="#">Privacy</a> · <a href="#">Terms</a></p>
-          </footer>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <div class="col-md-6">
+          <div class="service-card" style="background: white;">
+            <div class="service-icon bg-gradient-2">🚀</div>
+            <h3>Our Vision</h3>
+            <p>To be the world's most trusted advertising design partner, known for transforming brands through innovative, impactful, and inspiring creative work that sets new industry standards.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Values -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Core Values</h2>
+        <p>The principles that guide everything we do</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="service-card text-center">
+            <div class="service-icon bg-gradient-1 mx-auto">💡</div>
+            <h3>Innovation</h3>
+            <p>We constantly push boundaries and explore new creative territories to deliver fresh, cutting-edge designs.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="service-card text-center">
+            <div class="service-icon bg-gradient-2 mx-auto">🤝</div>
+            <h3>Collaboration</h3>
+            <p>We work closely with our clients as partners, ensuring their vision is at the heart of every project.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="service-card text-center">
+            <div class="service-icon bg-gradient-3 mx-auto">⭐</div>
+            <h3>Excellence</h3>
+            <p>We're committed to delivering the highest quality work, paying attention to every detail, every time.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="service-card text-center">
+            <div class="service-icon bg-gradient-1 mx-auto">📊</div>
+            <h3>Results</h3>
+            <p>Beautiful design is just the start—we focus on creating work that achieves your business objectives.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Process -->
+  <section class="section" style="background: var(--gradient-1); color: white;">
+    <div class="container">
+      <div class="section-title">
+        <h2 style="color: white;">Our Creative Process</h2>
+        <p style="color: rgba(255, 255, 255, 0.9);">How we transform ideas into impactful advertising campaigns</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="text-center">
+            <div class="service-icon mx-auto mb-3" style="background: rgba(255, 255, 255, 0.2); color: white;">1</div>
+            <h4>Discovery</h4>
+            <p style="opacity: 0.9;">We dive deep into understanding your brand, audience, and objectives through comprehensive research and strategy sessions.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="text-center">
+            <div class="service-icon mx-auto mb-3" style="background: rgba(255, 255, 255, 0.2); color: white;">2</div>
+            <h4>Ideation</h4>
+            <p style="opacity: 0.9;">Our creative team brainstorms innovative concepts, exploring multiple directions to find the perfect solution.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="text-center">
+            <div class="service-icon mx-auto mb-3" style="background: rgba(255, 255, 255, 0.2); color: white;">3</div>
+            <h4>Design</h4>
+            <p style="opacity: 0.9;">We bring concepts to life with stunning visuals, carefully crafted to resonate with your target audience.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="text-center">
+            <div class="service-icon mx-auto mb-3" style="background: rgba(255, 255, 255, 0.2); color: white;">4</div>
+            <h4>Delivery</h4>
+            <p style="opacity: 0.9;">We refine, optimize, and deliver your campaign assets, ensuring everything is perfect for launch.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Meet Our Team</h2>
+        <p>The creative minds behind our award-winning campaigns</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-3 col-md-6">
+          <div class="text-center">
+            <div class="author-avatar mx-auto mb-3 bg-gradient-1" style="width: 150px; height: 150px;"></div>
+            <h4>Alex Thompson</h4>
+            <p class="text-muted">Creative Director</p>
+            <p>15+ years crafting award-winning campaigns for global brands.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="text-center">
+            <div class="author-avatar mx-auto mb-3 bg-gradient-2" style="width: 150px; height: 150px;"></div>
+            <h4>Maya Patel</h4>
+            <p class="text-muted">Art Director</p>
+            <p>Specializes in visual storytelling and brand identity design.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="text-center">
+            <div class="author-avatar mx-auto mb-3 bg-gradient-3" style="width: 150px; height: 150px;"></div>
+            <h4>James Wilson</h4>
+            <p class="text-muted">Motion Designer</p>
+            <p>Expert in video ads and dynamic motion graphics.</p>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="text-center">
+            <div class="author-avatar mx-auto mb-3 bg-gradient-1" style="width: 150px; height: 150px;"></div>
+            <h4>Sofia Martinez</h4>
+            <p class="text-muted">Strategy Lead</p>
+            <p>Data-driven strategist ensuring campaigns deliver results.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section" style="background: var(--gradient-hero); color: white; text-align: center;">
+    <div class="container">
+      <h2 class="display-3 mb-4">Let's Create Together</h2>
+      <p class="lead mb-5">Ready to take your advertising to the next level? We'd love to hear about your project.</p>
+      <a href="contact.html" class="btn btn-custom btn-primary-custom btn-lg">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>AdCreative Studio</h4>
+          <p>We are a premium advertising design agency specializing in creating impactful campaigns that drive results.</p>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <p><a href="index.html">Home</a></p>
+          <p><a href="about.html">About Us</a></p>
+          <p><a href="index.html#services">Services</a></p>
+          <p><a href="contact.html">Contact</a></p>
+        </div>
+        <div class="footer-section">
+          <h4>Services</h4>
+          <p><a href="index.html#services">Social Media Ads</a></p>
+          <p><a href="index.html#services">Video Ads</a></p>
+          <p><a href="index.html#services">Print Ads</a></p>
+          <p><a href="index.html#services">Brand Identity</a></p>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <p>Email: hello@adcreative.studio</p>
+          <p>Phone: +1 (555) 123-4567</p>
+          <p>Address: 123 Creative Street, Design City, DC 12345</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024-2025 AdCreative Studio. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
 </body>
 
 </html>
